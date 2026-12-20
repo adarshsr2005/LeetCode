@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/adarshsr2005/LeetCode/tree/master/0013-roman-to-integer) |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
 ## Math
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/adarshsr2005/LeetCode/tree/master/0013-roman-to-integer) |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
 ## String
 |  |
 | ------- |
@@ -21,10 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
 ## Binary Search
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
 ## Linked List
 |  |
 | ------- |
@@ -39,4 +43,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+## Sorting
+|  |
+| ------- |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
+## Randomized
+|  |
+| ------- |
+| [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
 <!---LeetCode Topics End-->
