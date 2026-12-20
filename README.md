@@ -28,10 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/adarshsr2005/LeetCode/tree/master/0707-design-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/adarshsr2005/LeetCode/tree/master/0707-design-linked-list) |
 ## Hash Function
 |  |
 | ------- |
