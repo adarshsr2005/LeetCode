@@ -25,11 +25,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
 | [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
+| [0713-subarray-product-less-than-k](https://github.com/adarshsr2005/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 ## Binary Search
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
 | [0710-random-pick-with-blacklist](https://github.com/adarshsr2005/LeetCode/tree/master/0710-random-pick-with-blacklist) |
+| [0713-subarray-product-less-than-k](https://github.com/adarshsr2005/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 ## Linked List
 |  |
 | ------- |
@@ -60,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/adarshsr2005/LeetCode/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/adarshsr2005/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/adarshsr2005/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
