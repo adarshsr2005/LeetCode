@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/adarshsr2005/LeetCode/tree/master/0013-roman-to-integer) |
+| [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
 ## Math
 |  |
 | ------- |
@@ -18,8 +19,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
 ## Binary Search
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/adarshsr2005/LeetCode/tree/master/0704-binary-search) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/adarshsr2005/LeetCode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
